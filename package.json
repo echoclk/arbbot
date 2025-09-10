@@ -1,0 +1,30 @@
+{
+  "name": "defi-flash-arbitrage",
+  "version": "1.0.0",
+  "description": "DeFi arbitrage bot using Aave flash loans between Uniswap and SushiSwap",
+  "main": "scripts/deploy.js",
+  "scripts": {
+    "compile": "echo 'Use solc to compile contracts in production'",
+    "deploy": "node scripts/deploy.js",
+    "start-bot": "node scripts/arbitrage-bot.js",
+    "test": "echo 'Add your tests here'"
+  },
+  "keywords": [
+    "defi",
+    "arbitrage",
+    "flash-loans",
+    "uniswap",
+    "sushiswap",
+    "aave",
+    "solidity"
+  ],
+  "dependencies": {
+    "ethers": "^5.7.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "solc": "^0.8.19"
+  },
+  "author": "DeFi Developer",
+  "license": "MIT"
+}
